@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profil | Cristiano Ronaldo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-curtain"></div>
+<div class="progress" id="progress"></div>
+
+<nav id="nav">
+  <a href="index.html" class="logo">CR7</a>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="info.html">Informasi</a></li>
+    <li><a href="profil.html" class="active">Profil</a></li>
+  </ul>
+</nav>
+
+<section style="padding-top:8rem">
+  <div class="title reveal"><h2>PROFIL <span>CRISTIANO RONALDO</span></h2></div>
+  <div class="profile">
+    <div class="avatar reveal">
+      <!-- Ganti dengan foto: <img src="media/ronaldo.jpg" alt="Cristiano Ronaldo"> -->
+      <div class="name">CRISTIANO RONALDO · CR7</div>
+    </div>
+
+    <div class="reveal">
+      <div class="tabs">
+        <button class="tab active" data-tab="bio">Biodata</button>
+        <button class="tab" data-tab="main">Gaya Bermain</button>
+        <button class="tab" data-tab="life">Kehidupan</button>
+      </div>
+
+      <div class="tab-panel active" id="bio">
+        <table>
+          <tr><td>Nama Lengkap</td><td>Cristiano Ronaldo dos Santos Aveiro</td></tr>
+          <tr><td>Lahir</td><td>5 Februari 1985, Funchal, Madeira, Portugal</td></tr>
+          <tr><td>Tinggi</td><td>187 cm</td></tr>
+          <tr><td>Posisi</td><td>Penyerang</td></tr>
+          <tr><td>Nomor Punggung</td><td>7</td></tr>
+          <tr><td>Kaki Dominan</td><td>Kanan</td></tr>
+          <tr><td>Klub Saat Ini</td><td>Al Nassr</td></tr>
+          <tr><td>Tim Nasional</td><td>Portugal</td></tr>
+        </table>
+      </div>
+
+      <div class="tab-panel skills" id="main">
+        <p>Ronaldo dikenal karena kecepatan, lompatan tinggi, tembakan keras, dan insting mencetak gol yang tajam, serta etos latihan yang luar biasa.</p>
+        <div class="bar"><label><span>Finishing</span><span>95</span></label><div class="track"><div class="fill" data-w="95"></div></div></div>
+        <div class="bar"><label><span>Sundulan</span><span>94</span></label><div class="track"><div class="fill" data-w="94"></div></div></div>
+        <div class="bar"><label><span>Tenaga Tembakan</span><span>93</span></label><div class="track"><div class="fill" data-w="93"></div></div></div>
+        <div class="bar"><label><span>Kecepatan</span><span>88</span></label><div class="track"><div class="fill" data-w="88"></div></div></div>
+        <div class="bar"><label><span>Disiplin & Fisik</span><span>97</span></label><div class="track"><div class="fill" data-w="97"></div></div></div>
+        <small style="color:var(--muted)">*Nilai ilustrasi untuk keperluan tampilan.</small>
+      </div>
+
+      <div class="tab-panel" id="life">
+        <p>Ronaldo lahir dan tumbuh di Madeira dari keluarga sederhana. Namanya "Ronaldo" diambil dari nama Ronald Reagan, aktor favorit ayahnya.</p>
+        <p>Di luar lapangan, ia aktif dalam kegiatan amal dan dikenal punya merek bisnis sendiri bernama CR7. Ia memiliki lima anak dan sangat terbuka soal kehidupan keluarganya.</p>
+        <p>Ia juga salah satu figur olahraga dengan pengikut media sosial terbanyak di dunia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="title reveal"><h2>MULTIMEDIA <span>& GALERI</span></h2></div>
+  <div class="media-box reveal">
+    <!-- Taruh file kamu di folder media/ lalu sesuaikan nama file -->
+    <video controls poster="media/poster.jpg">
+      <source src="media/ronaldo.mp4" type="video/mp4">
+      Browser kamu tidak mendukung video.
+    </video>
+    <audio controls>
+      <source src="media/lagu.mp3" type="audio/mpeg">
+      Browser kamu tidak mendukung audio.
+    </audio>
+    <div class="gallery" id="gallery">
+      <div class="ph" data-src="media/foto1.jpg"><img src="media/foto1.jpg" alt="Foto 1" onerror="this.remove()"></div>
+      <div class="ph" data-src="media/foto2.jpg"><img src="media/foto2.jpg" alt="Foto 2" onerror="this.remove()"></div>
+      <div class="ph" data-src="media/foto3.jpg"><img src="media/foto3.jpg" alt="Foto 3" onerror="this.remove()"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="title reveal"><h2>KIRIM <span>PESAN</span></h2></div>
+  <form id="fanForm" class="reveal" novalidate>
+    <div><input type="text" id="nama" placeholder="Nama kamu"><div class="err" id="eNama"></div></div>
+    <div><input type="email" id="email" placeholder="Email"><div class="err" id="eEmail"></div></div>
+    <div>
+      <select id="fav">
+        <option value="">Momen favorit Ronaldo…</option>
+        <option>Juara Liga Champions</option>
+        <option>Juara Euro 2016</option>
+        <option>Gol salto (bicycle kick)</option>
+        <option>Rekor gol internasional</option>
+      </select><div class="err" id="eFav"></div>
+    </div>
+    <div><textarea id="pesan" rows="4" placeholder="Tulis pesan untuk CR7…"></textarea><div class="err" id="ePesan"></div></div>
+    <button class="btn solid" type="submit">Kirim Pesan</button>
+  </form>
+  <div class="msgs" id="msgs"></div>
+</section>
+
+<footer>
+  <p>© 2026 Website Penggemar Cristiano Ronaldo · Tugas Pemrograman Web 1</p>
+  <p style="margin-top:.5rem">Sumber referensi: <a href="https://id.wikipedia.org/wiki/Cristiano_Ronaldo" target="_blank" rel="noopener" style="color:var(--gold)">Wikipedia</a> · <a href="https://www.cristianoronaldo.com" target="_blank" rel="noopener" style="color:var(--gold)">Situs resmi</a></p>
+</footer>
+
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<button class="to-top" id="toTop">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
